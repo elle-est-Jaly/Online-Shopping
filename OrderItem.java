@@ -1,7 +1,6 @@
 package com.onlineshopping;
 
 public class OrderItem {
-
     Product product;
     int quantity;
     double price;
